@@ -1,0 +1,54 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Global" [ref=e3]:
+      - link "📈 StockTrader Pro" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6] [cursor=pointer]: 📈 StockTrader Pro
+      - generic [ref=e7]:
+        - link "Dashboard" [ref=e8] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Markets" [ref=e9] [cursor=pointer]:
+          - /url: /markets
+        - link "Portfolio" [ref=e10] [cursor=pointer]:
+          - /url: /portfolio
+        - link "Trade" [ref=e11] [cursor=pointer]:
+          - /url: /trading
+        - link "Analysis" [ref=e12] [cursor=pointer]:
+          - /url: /analysis
+      - generic [ref=e13]:
+        - button "Sign In" [ref=e14]
+        - link "Start Trading" [ref=e15] [cursor=pointer]:
+          - /url: /auth/register
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - img [ref=e21]
+        - heading "Welcome Back" [level=1] [ref=e23]
+        - paragraph [ref=e24]: Sign in to access your stock education dashboard
+      - button "Continue with Google" [ref=e25]:
+        - img [ref=e26]
+        - generic [ref=e31]: Continue with Google
+      - generic [ref=e36]: or
+      - generic [ref=e37]:
+        - textbox "Email address" [disabled] [ref=e38]
+        - textbox "Password" [disabled] [ref=e39]
+        - button "Sign in with Email (Coming Soon)" [disabled] [ref=e40]
+      - paragraph [ref=e42]:
+        - text: Don't have an account?
+        - button "Sign up with Google" [ref=e43]
+    - generic [ref=e44]:
+      - paragraph [ref=e45]: "Get access to:"
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - img [ref=e48]
+          - generic [ref=e50]: Live Trading
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]: Educational Content
+        - generic [ref=e55]:
+          - img [ref=e56]
+          - generic [ref=e58]: Market Analysis
+```

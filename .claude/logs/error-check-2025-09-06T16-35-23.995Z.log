@@ -1,0 +1,9 @@
+[2025-09-06T16:35:24.000Z] 🔍 Starting error detection scan...
+[2025-09-06T16:35:28.712Z] ❌ Found 2 error types:
+[2025-09-06T16:35:28.713Z]   - error: 11 occurrences
+[2025-09-06T16:35:28.713Z]   - 500: 3 occurrences
+[2025-09-06T16:35:28.714Z] 🔧 Triggering auto-fix workflow...
+[2025-09-06T16:35:28.768Z] 🔍 Checking API endpoints...
+[2025-09-06T16:35:29.535Z] ❌ API endpoint /api/auth/session returned 401
+[2025-09-06T16:35:29.565Z] ❌ API endpoint /api/auth/providers returned 401
+[2025-09-06T16:35:29.566Z] 🏁 Error detection scan complete

@@ -1,0 +1,275 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Global" [ref=e3]:
+      - link "📈 StockTrader Pro" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6] [cursor=pointer]: 📈 StockTrader Pro
+      - generic [ref=e7]:
+        - link "Dashboard" [ref=e8] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Markets" [ref=e9] [cursor=pointer]:
+          - /url: /markets
+        - link "Portfolio" [ref=e10] [cursor=pointer]:
+          - /url: /portfolio
+        - link "Trade" [ref=e11] [cursor=pointer]:
+          - /url: /trading
+        - link "Analysis" [ref=e12] [cursor=pointer]:
+          - /url: /analysis
+      - generic [ref=e13]:
+        - button "Sign In" [ref=e14]
+        - link "Start Trading" [ref=e15] [cursor=pointer]:
+          - /url: /auth/register
+  - generic [ref=e16]:
+    - banner [ref=e17]:
+      - navigation "Global" [ref=e18]:
+        - link "📈 StockTrader Pro" [ref=e20] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e21] [cursor=pointer]: 📈 StockTrader Pro
+        - generic [ref=e22]:
+          - link "Dashboard" [ref=e23] [cursor=pointer]:
+            - /url: /dashboard
+          - link "Markets" [ref=e24] [cursor=pointer]:
+            - /url: /markets
+          - link "Portfolio" [ref=e25] [cursor=pointer]:
+            - /url: /portfolio
+          - link "Trade" [ref=e26] [cursor=pointer]:
+            - /url: /trading
+          - link "Analysis" [ref=e27] [cursor=pointer]:
+            - /url: /analysis
+        - generic [ref=e28]:
+          - button "Sign In" [ref=e29]
+          - link "Start Trading" [ref=e30] [cursor=pointer]:
+            - /url: /auth/register
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - heading "Professional Stock Trading Platform" [level=1] [ref=e34]:
+          - text: Professional
+          - generic [ref=e35]: Stock Trading
+          - text: Platform
+        - paragraph [ref=e36]: Trade real stocks with advanced analytics, real-time market data, and professional-grade tools. Build and manage your investment portfolio.
+      - generic [ref=e37]:
+        - link "Start Trading Now" [ref=e38] [cursor=pointer]:
+          - /url: /auth/register
+          - text: Start Trading Now
+          - img [ref=e39] [cursor=pointer]
+        - link "View Dashboard" [ref=e41] [cursor=pointer]:
+          - /url: /dashboard
+          - text: View Dashboard
+          - img [ref=e42] [cursor=pointer]
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - img [ref=e47]
+          - heading "Real-Time Trading" [level=3] [ref=e49]
+          - paragraph [ref=e50]: Execute trades instantly with live market data and real-time pricing.
+        - generic [ref=e51]:
+          - img [ref=e53]
+          - heading "Advanced Analytics" [level=3] [ref=e55]
+          - paragraph [ref=e56]: Professional charts, technical indicators, and market analysis tools.
+        - generic [ref=e57]:
+          - img [ref=e59]
+          - heading "Portfolio Management" [level=3] [ref=e61]
+          - paragraph [ref=e62]: Track performance, manage risk, and optimize your investment strategy.
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - heading "Live Market Data" [level=2] [ref=e66]
+        - paragraph [ref=e67]: Real-time stock prices and market indices
+        - generic [ref=e68]: "Last updated: 9:43:59 AM"
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "S&P 500" [level=3] [ref=e71]
+          - generic [ref=e72]: 4,756.50
+          - generic [ref=e73]:
+            - img [ref=e74]
+            - text: +$23.45 (+0.49%)
+        - generic [ref=e76]:
+          - heading "Dow Jones" [level=3] [ref=e77]
+          - generic [ref=e78]: 37,863.20
+          - generic [ref=e79]:
+            - img [ref=e80]
+            - text: $-45.23 (-0.12%)
+        - generic [ref=e82]:
+          - heading "NASDAQ" [level=3] [ref=e83]
+          - generic [ref=e84]: 14,834.75
+          - generic [ref=e85]:
+            - img [ref=e86]
+            - text: +$87.34 (+0.59%)
+      - generic [ref=e88]:
+        - heading "Most Active Stocks" [level=3] [ref=e89]
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - heading "AAPL" [level=4] [ref=e94]
+                - paragraph [ref=e95]: Apple Inc.
+              - generic [ref=e97]: $175.43
+            - generic [ref=e98]:
+              - generic [ref=e99]:
+                - img [ref=e100]
+                - text: +$2.34
+              - generic [ref=e102]: +1.35%
+            - button "Trade AAPL" [ref=e104]
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - generic [ref=e107]:
+                - heading "MSFT" [level=4] [ref=e108]
+                - paragraph [ref=e109]: Microsoft Corp.
+              - generic [ref=e111]: $378.85
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - img [ref=e114]
+                - text: $-5.21
+              - generic [ref=e116]: "-1.36%"
+            - button "Trade MSFT" [ref=e118]
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e121]:
+                - heading "GOOGL" [level=4] [ref=e122]
+                - paragraph [ref=e123]: Alphabet Inc.
+              - generic [ref=e125]: $142.56
+            - generic [ref=e126]:
+              - generic [ref=e127]:
+                - img [ref=e128]
+                - text: +$1.87
+              - generic [ref=e130]: +1.33%
+            - button "Trade GOOGL" [ref=e132]
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - generic [ref=e135]:
+                - heading "AMZN" [level=4] [ref=e136]
+                - paragraph [ref=e137]: Amazon.com Inc.
+              - generic [ref=e139]: $144.23
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - img [ref=e142]
+                - text: +$0.45
+              - generic [ref=e144]: +0.31%
+            - button "Trade AMZN" [ref=e146]
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - generic [ref=e149]:
+                - heading "TSLA" [level=4] [ref=e150]
+                - paragraph [ref=e151]: Tesla Inc.
+              - generic [ref=e153]: $248.87
+            - generic [ref=e154]:
+              - generic [ref=e155]:
+                - img [ref=e156]
+                - text: $-12.45
+              - generic [ref=e158]: "-4.77%"
+            - button "Trade TSLA" [ref=e160]
+          - generic [ref=e161]:
+            - generic [ref=e162]:
+              - generic [ref=e163]:
+                - heading "NVDA" [level=4] [ref=e164]
+                - paragraph [ref=e165]: NVIDIA Corp.
+              - generic [ref=e167]: $875.28
+            - generic [ref=e168]:
+              - generic [ref=e169]:
+                - img [ref=e170]
+                - text: +$24.12
+              - generic [ref=e172]: +2.84%
+            - button "Trade NVDA" [ref=e174]
+    - generic [ref=e176]:
+      - generic [ref=e177]:
+        - heading "Professional Trading Tools" [level=2] [ref=e178]:
+          - text: Professional
+          - generic [ref=e179]: Trading Tools
+        - paragraph [ref=e180]: Everything you need to trade stocks professionally. Advanced tools, real-time data, and secure trading infrastructure.
+      - generic [ref=e181]:
+        - generic [ref=e182]:
+          - img [ref=e184]
+          - heading "Real-Time Trading" [level=3] [ref=e186]
+          - paragraph [ref=e187]: Execute trades instantly with live market data and lightning-fast order execution.
+        - generic [ref=e188]:
+          - img [ref=e190]
+          - heading "Advanced Charting" [level=3] [ref=e192]
+          - paragraph [ref=e193]: Professional-grade charts with technical indicators, candlesticks, and analysis tools.
+        - generic [ref=e194]:
+          - img [ref=e196]
+          - heading "Portfolio Analytics" [level=3] [ref=e198]
+          - paragraph [ref=e199]: Comprehensive portfolio tracking with performance metrics and risk analysis.
+        - generic [ref=e200]:
+          - img [ref=e202]
+          - heading "Global Markets" [level=3] [ref=e204]
+          - paragraph [ref=e205]: Access to NYSE, NASDAQ, and international stock markets around the world.
+        - generic [ref=e206]:
+          - img [ref=e208]
+          - heading "24/7 Monitoring" [level=3] [ref=e210]
+          - paragraph [ref=e211]: Round-the-clock market monitoring with alerts and notifications.
+        - generic [ref=e212]:
+          - img [ref=e214]
+          - heading "Secure Trading" [level=3] [ref=e216]
+          - paragraph [ref=e217]: Bank-level security with encrypted transactions and secure account management.
+    - generic [ref=e219]:
+      - generic [ref=e220]:
+        - heading "Trusted by Professional Traders" [level=2] [ref=e221]
+        - paragraph [ref=e222]: Join thousands of investors trading with our platform every day
+      - generic [ref=e223]:
+        - generic [ref=e224]:
+          - generic [ref=e225]: $2.5B+
+          - generic [ref=e226]: Trading Volume Daily
+        - generic [ref=e227]:
+          - generic [ref=e228]: 100K+
+          - generic [ref=e229]: Active Traders
+        - generic [ref=e230]:
+          - generic [ref=e231]: 99.9%
+          - generic [ref=e232]: Platform Uptime
+        - generic [ref=e233]:
+          - generic [ref=e234]: 5,000+
+          - generic [ref=e235]: Global Stocks Available
+      - generic [ref=e237]:
+        - heading "Ready to start trading?" [level=3] [ref=e238]
+        - paragraph [ref=e239]: Get access to real-time market data, advanced analytics, and professional trading tools.
+        - button "Open Trading Account" [ref=e240]
+    - contentinfo [ref=e241]:
+      - generic [ref=e242]:
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - link "📈 Stock Buddy" [ref=e245] [cursor=pointer]:
+              - /url: /
+            - paragraph [ref=e246]: Making investing education accessible and fun for the next generation. Learn, practice, and grow your wealth with confidence.
+          - generic [ref=e247]:
+            - heading "Learn" [level=4] [ref=e248]
+            - list [ref=e249]:
+              - listitem [ref=e250]:
+                - link "Stock Basics" [ref=e251] [cursor=pointer]:
+                  - /url: /education/basics
+              - listitem [ref=e252]:
+                - link "Reading Charts" [ref=e253] [cursor=pointer]:
+                  - /url: /education/charts
+              - listitem [ref=e254]:
+                - link "Risk Management" [ref=e255] [cursor=pointer]:
+                  - /url: /education/risk
+              - listitem [ref=e256]:
+                - link "Market Psychology" [ref=e257] [cursor=pointer]:
+                  - /url: /education/psychology
+          - generic [ref=e258]:
+            - heading "Company" [level=4] [ref=e259]
+            - list [ref=e260]:
+              - listitem [ref=e261]:
+                - link "About Us" [ref=e262] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e263]:
+                - link "Contact" [ref=e264] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e265]:
+                - link "Privacy Policy" [ref=e266] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e267]:
+                - link "Terms of Service" [ref=e268] [cursor=pointer]:
+                  - /url: /terms
+        - generic [ref=e269]:
+          - paragraph [ref=e270]: © 2024 Stock Buddy. All rights reserved. Educational purposes only.
+          - generic [ref=e271]:
+            - link "Twitter" [ref=e272] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=e273] [cursor=pointer]:
+              - /url: "#"
+            - link "YouTube" [ref=e274] [cursor=pointer]:
+              - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=e280] [cursor=pointer]:
+    - img [ref=e281] [cursor=pointer]
+  - alert [ref=e284]
+```
