@@ -3,7 +3,6 @@
 import { signIn } from 'next-auth/react'
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import Image from 'next/image'
 
 export default function SignInPage() {
   const [isLoading, setIsLoading] = useState(false)
@@ -39,7 +38,7 @@ export default function SignInPage() {
       })
       
       if (result?.error) {
-        setError('Invalid email or password. Try: demo@example.com / demo123')
+        setError('Invalid email or password. Please try again.')
       } else if (result?.ok) {
         window.location.href = '/dashboard'
       }
@@ -171,12 +170,12 @@ export default function SignInPage() {
             </button>
           </form>
 
-          {/* Demo Credentials Info */}
+          {/* Test Credentials Info */}
           <div className="mt-4 p-3 bg-blue-50 border border-blue-200 rounded-lg">
             <p className="text-sm text-blue-700">
-              <strong>Demo Credentials:</strong><br />
-              Email: demo@example.com<br />
-              Password: demo123
+              <strong>Test Credentials:</strong><br />
+              Email: admin@example.com | Password: password123<br />
+              Email: user@example.com | Password: password123
             </p>
           </div>
 
@@ -184,12 +183,12 @@ export default function SignInPage() {
           <div className="mt-8 text-center">
             <p className="text-sm text-gray-600">
               Don&apos;t have an account?{' '}
-              <button
-                onClick={handleGoogleSignIn}
+              <a
+                href="/register"
                 className="text-blue-600 hover:text-blue-700 font-medium"
               >
-                Sign up with Google
-              </button>
+                Create one here
+              </a>
             </p>
           </div>
         </div>

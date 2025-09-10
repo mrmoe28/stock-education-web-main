@@ -2,6 +2,23 @@ import NextAuth from 'next-auth'
 import GoogleProvider from 'next-auth/providers/google'
 import CredentialsProvider from 'next-auth/providers/credentials'
 import { NextAuthOptions } from 'next-auth'
+import bcrypt from 'bcryptjs'
+
+// Simple in-memory user store (replace with database in production)
+const users = [
+  {
+    id: '1',
+    email: 'admin@example.com',
+    password: '$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj4J/7Qz8K2a', // 'password123'
+    name: 'Admin User',
+  },
+  {
+    id: '2',
+    email: 'user@example.com',
+    password: '$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj4J/7Qz8K2a', // 'password123'
+    name: 'Regular User',
+  }
+]
 
 export const authOptions: NextAuthOptions = {
   providers: [
@@ -10,7 +27,7 @@ export const authOptions: NextAuthOptions = {
       clientId: process.env.GOOGLE_CLIENT_ID!,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
     }),
-    // Temporary credentials provider for development
+    // Email/Password credentials provider
     CredentialsProvider({
       name: 'credentials',
       credentials: {
@@ -18,15 +35,25 @@ export const authOptions: NextAuthOptions = {
         password: { label: 'Password', type: 'password' }
       },
       async authorize(credentials) {
-        // Simple demo authentication - replace with real logic
-        if (credentials?.email === 'demo@example.com' && credentials?.password === 'demo123') {
-          return {
-            id: '1',
-            email: 'demo@example.com',
-            name: 'Demo User',
-          }
+        if (!credentials?.email || !credentials?.password) {
+          return null
         }
-        return null
+
+        const user = users.find(u => u.email === credentials.email)
+        if (!user) {
+          return null
+        }
+
+        const isPasswordValid = await bcrypt.compare(credentials.password, user.password)
+        if (!isPasswordValid) {
+          return null
+        }
+
+        return {
+          id: user.id,
+          email: user.email,
+          name: user.name,
+        }
       }
     })
   ],
